@@ -1,11 +1,13 @@
-<h1> 👋 Hi, I’m Thandokuhle Brian Msane </h1>
+<h1> 👋 Hi, I’m Brian Msane </h1>
 
-<li> 👀 I’m interested in AI, Data Science, Data Engineering, and Analytics.
-<li> 🌱 I’m currently mastering Data, Cloud, and Software Engineering.
-<li> 💞️ I’m looking to collaborate on any topic above.
-<li> 📫 How to reach me: msanebrianboss@gmail.com | +268 7842 8279.
-<li> 😄 Pronouns: he/him
+<p> 👀 I’m interested in AI, Data Science, Data Engineering, and Analytics. </p>
+<p>🌱 I’m currently mastering Data, Cloud, and Software Engineering. </p>
+<p> 💞️ I’m looking to collaborate on any topic above. </p>
+<p> 📫 How to reach me: msanebrianboss@gmail.com </p>
+<p> 😄 Pronouns: he/him </p>
 
 <h2>Achievements 🏅</h2>
-<li> ✨ 3X Deep Learning IndabaX Eswatini Hackathon Winner
-<li> ✨ 1X Poster Presentation Winner
+<ul>
+<li> ✨ 3X Deep Learning IndabaX Eswatini Hackathon Winner </li>
+<li> ✨ 1X Poster Presentation Winner </li>
+</ul>
